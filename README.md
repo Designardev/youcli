@@ -2,7 +2,7 @@
 
 # YouCLI
 
-**Assistente de código com IA para Windows, com vários provedores e modelos.**
+**Assistente de código com IA para Windows e Linux, com vários provedores e modelos.**
 
 [**⬇️ Baixar a versão mais recente**](https://github.com/Designardev/youcli/releases/latest)
 
@@ -22,7 +22,7 @@ Um app de desktop em que a IA lê, explica e altera o seu projeto, sempre pedind
 - **Troca de modelo quando a cota acaba**, sem perder a conversa.
 - **Atualização com um clique.**
 
-## Instalar
+## Instalar no Windows
 
 1. Baixe o arquivo `YouCLI-Setup-x.y.z.exe` em [**Releases**](https://github.com/Designardev/youcli/releases/latest).
 2. Execute. Como o instalador ainda não é assinado, o Windows pode mostrar o aviso do SmartScreen: clique em **Mais informações → Executar assim mesmo**.
@@ -32,9 +32,30 @@ Baixe **somente desta página**. Este é o único lugar oficial de distribuiçã
 
 **Requisitos:** Windows 10 ou 11 de 64 bits (testado no Windows 11), cerca de 600 MB livres e internet. O modo **Baixar** dos repositórios usa o [Git](https://git-scm.com).
 
+## Instalar no Linux (beta)
+
+Para computadores **Intel ou AMD de 64 bits**. Baixe o arquivo em [**Releases**](https://github.com/Designardev/youcli/releases/latest).
+
+**Fedora (KDE e outras edições):**
+
+```bash
+sudo dnf install ./YouCLI-x.y.z-x86_64.rpm
+```
+
+Depois abra **YouCLI** pelo menu de aplicativos.
+
+**Outras distribuições (AppImage):**
+
+```bash
+chmod +x YouCLI-x.y.z-x86_64.AppImage
+./YouCLI-x.y.z-x86_64.AppImage
+```
+
+A versão Linux é nova: o `.rpm` foi testado automaticamente no Fedora 45, sem ambiente gráfico real, e o AppImage ainda não foi testado. Para guardar chaves no app, é preciso um cofre de senhas ativo (KWallet no KDE ou GNOME Keyring). Encontrou um problema? [Abra uma Issue](https://github.com/Designardev/youcli/issues/new) informando a distribuição e o ambiente gráfico.
+
 ## Privacidade
 
-Chaves, conversas e configurações ficam no seu computador, e as chaves são criptografadas pelo Windows. O que você envia a um modelo é tratado pelas regras do fornecedor dele. Os modelos grátis podem usar o conteúdo para melhorar o serviço: não envie segredos a eles.
+Chaves, conversas e configurações ficam no seu computador, e as chaves são criptografadas pelo sistema. O que você envia a um modelo é tratado pelas regras do fornecedor dele. Os modelos grátis podem usar o conteúdo para melhorar o serviço: não envie segredos a eles.
 
 A IA pode errar. Revise antes de permitir uma alteração e mantenha cópias de segurança.
 
