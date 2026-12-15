@@ -17,7 +17,8 @@ Um app de desktop em que a IA lê, explica e altera o seu projeto, sempre pedind
 - **Vários provedores de IA:** modelos grátis do OpenCode, NVIDIA, Google Gemini, Groq, Cerebras, OpenRouter, Mistral, Claude, OpenAI, DeepSeek, Ollama e qualquer serviço compatível com a API da OpenAI.
 - **Cada conversa com seu modelo e sua pasta**, ou sem pasta, só para conversar.
 - **Repositórios do GitHub:** edite direto no GitHub (modo Remoto) ou baixe uma cópia e envie quando quiser.
-- **MCPs, Skills e Conectores:** Context7, Serena, Playwright, GitHub, Caveman, ou o que você colar em JSON.
+- **MCPs, Skills e Conectores:** Context7, Serena, GitHub, Cloudflare, Coolify, Playwright, Caveman, ou o que você colar em JSON. Cada conector tem uma página com o passo a passo.
+- **Imagens na conversa:** cole um print com Ctrl+V ou arraste o arquivo. Etiquetas mostram o que cada modelo aceita.
 - **Troca de modelo quando a cota acaba**, sem perder a conversa.
 - **Atualização com um clique.**
 
