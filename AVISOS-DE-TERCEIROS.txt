@@ -749,3 +749,19 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+## Logos
+
+Os ícones em ui/logos identificam os serviços integrados. Vêm do Simple Icons (CC0 1.0), do Lobe Icons (MIT) e dos sites ou repositórios oficiais de Playwright, Context7, Serena e OmniRoute. Nomes e marcas pertencem aos respectivos donos, que não endossam o YouCLI.
+
+## Programas baixados sob demanda
+
+O YouCLI não os inclui no instalador: baixa cada um do npm ou do PyPI quando você liga o conector, na versão indicada, e cada um segue a licença do seu autor.
+
+- @bytebase/dbhub 2.2.0 (MIT): https://github.com/bytebase/dbhub
+- mongodb-mcp-server 3.6.0 (Apache-2.0): https://github.com/mongodb-js/mongodb-mcp-server
+- redis-mcp-server 0.5.1 (MIT): https://github.com/redis/mcp-redis
+- ssh-mcp 2.34.0 (MIT): https://github.com/tufantunc/ssh-mcp
+- @elastic/mcp-server-elasticsearch 0.1.1 (Apache-2.0): https://github.com/elastic/mcp-server-elasticsearch
+- hostinger-api-mcp 7.3.0 (MIT): https://github.com/hostinger/api-mcp-server
+- n8n-mcp 2.107.0 (MIT): https://github.com/czlonkowski/n8n-mcp
