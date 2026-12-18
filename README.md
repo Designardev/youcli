@@ -18,8 +18,9 @@ Um app de desktop em que a IA lê, explica e altera o seu projeto, sempre pedind
 - **Cada conversa com seu modelo e sua pasta**, ou sem pasta, só para conversar.
 - **Repositórios do GitHub, com até 5 contas:** edite direto no GitHub (modo Remoto) ou baixe uma cópia e envie quando quiser.
 - **Contexto principal e auxiliar:** a pasta do seu PC é a principal; repositórios e outras pastas entram como apoio, na mesma conversa.
-- **Central de Conectores:** GitHub, Cloudflare e Zero Trust, Coolify, Hostinger, Docker, SSH, SQLite, PostgreSQL, MySQL, MariaDB, MongoDB, Redis, Elasticsearch, Sentry, Postman, npm, Hugging Face, n8n, Notion e Playwright. Bancos, SSH e Elasticsearch começam em somente leitura.
-- **MCPs e Skills:** Context7, Serena, Caveman, ou o que você colar em JSON.
+- **Central de Conectores:** GitHub, Cloudflare e Zero Trust, Coolify, Hostinger, Docker, SSH, SQLite, PostgreSQL, MySQL, MariaDB, MongoDB, Redis, Elasticsearch, Sentry, Postman, npm, Hugging Face, n8n, Notion, Playwright e Pesquisa na web. Bancos, SSH e Elasticsearch começam em somente leitura.
+- **MCPs e Skills:** Context7, Serena, ou o que você colar em JSON. Skills (Caveman, depuração sistemática, verificação antes de concluir e desenvolvimento guiado por testes) carregam só quando a IA precisa.
+- **Inteligência:** economia de saída das ferramentas, modelo diferente por tarefa, descrição de imagens por outro modelo, medidor de contexto por conector, pesquisa na web e memória global de preferências. Tudo opcional e desligado por padrão.
 - **Imagens na conversa:** cole um print com Ctrl+V ou arraste o arquivo. Etiquetas mostram o que cada modelo aceita.
 - **Troca de modelo quando a cota acaba**, sem perder a conversa.
 - **Atualização com um clique.**

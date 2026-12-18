@@ -754,6 +754,13 @@ SOFTWARE.
 
 Os ícones em ui/logos identificam os serviços integrados. Vêm do Simple Icons (CC0 1.0), do Lobe Icons (MIT) e dos sites ou repositórios oficiais de Playwright, Context7, Serena e OmniRoute. Nomes e marcas pertencem aos respectivos donos, que não endossam o YouCLI.
 
+## Skills baixadas sob demanda
+
+Quando você liga uma skill, o YouCLI baixa os arquivos de uma versão fixa (conferida por hash) e os guarda no seu PC. São textos de instrução para a IA, cada um com a licença do seu autor:
+
+- Caveman, de Julius Brussee (Apache-2.0): https://github.com/JuliusBrussee/caveman
+- verification-before-completion, systematic-debugging e test-driven-development, de Jesse Vincent, projeto Superpowers (MIT): https://github.com/obra/superpowers
+
 ## Programas baixados sob demanda
 
 O YouCLI não os inclui no instalador: baixa cada um do npm ou do PyPI quando você liga o conector, na versão indicada, e cada um segue a licença do seu autor.
